@@ -190,7 +190,7 @@
     <dependency>
       <groupId>org.elasticsearch</groupId>
       <artifactId>elasticsearch</artifactId>
-      <version>8.19.15</version>
+      <version>8.19.19</version>
     </dependency>
     <!-- elastic4s moved to community fork (nl.gn0s1s) by Philippus after the
          original com.sksamuel line stopped publishing past 8.11.5. Package
